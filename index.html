@@ -37,7 +37,7 @@
   }
   * { box-sizing: border-box; }
   html { scrollbar-gutter: stable; overflow-x: hidden; }
-  html, body { min-height: 100%; }
+  html, body { min-height: 100%; overflow-x: clip; }
   body {
     margin: 0;
     background: var(--bg);
@@ -58,7 +58,7 @@
   .author { font-size: .85rem; color: var(--sub); margin: 0; letter-spacing: .08em; }
 
   /* 책이 화면 높이 안에 들어오도록 폭을 제한하고, 넘기는 동안 튀어나오는 부분은 잘라서 화면이 흔들리지 않게 */
-  .stage { width: 100%; max-width: min(96vw, calc((100dvh - 195px) * 2.2)); overflow: clip; overflow-clip-margin: 24px; }
+  .stage { width: 100%; max-width: min(90vw, calc((100dvh - 230px) * 2.2)); overflow: visible; }
   #book { margin: 0 auto; }
 
   .page { background: transparent; overflow: hidden; }
