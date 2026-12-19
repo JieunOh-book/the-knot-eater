@@ -48,8 +48,8 @@
     align-items: center;
     justify-content: center;   /* 화면 세로 가운데 */
     min-height: 100vh; min-height: 100dvh;
-    gap: 18px;
-    padding-block: 28px;
+    gap: 12px;
+    padding-block: 16px;
     padding-left: max(16px, env(safe-area-inset-left, 0px));
     padding-right: max(16px, env(safe-area-inset-right, 0px));
   }
@@ -58,7 +58,7 @@
   .author { font-size: .85rem; color: var(--sub); margin: 0; letter-spacing: .08em; }
 
   /* 책이 화면 높이 안에 들어오도록 폭을 제한하고, 넘기는 동안 튀어나오는 부분은 잘라서 화면이 흔들리지 않게 */
-  .stage { width: 100%; max-width: min(1180px, calc((100dvh - 230px) * 2.2)); overflow: clip; overflow-clip-margin: 24px; }
+  .stage { width: 100%; max-width: min(96vw, calc((100dvh - 195px) * 2.2)); overflow: clip; overflow-clip-margin: 24px; }
   #book { margin: 0 auto; }
 
   .page { background: transparent; overflow: hidden; }
